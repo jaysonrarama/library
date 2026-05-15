@@ -1,0 +1,61 @@
+body {
+    background: url("image/bok.webp") no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    z-index: -1;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.15);
+    color: white;
+}
+
+h2 {
+    color: white;
+    font-weight: bold;
+}
+
+.table {
+    background: rgba(255,255,255,0.08);
+    color: white;
+}
+
+.table-dark th {
+    background: rgba(0,0,0,0.75) !important;
+    color: white;
+}
+
+.table td {
+    background: rgba(255,255,255,0.05);
+    color: white;
+    vertical-align: middle;
+}
+
+.table tr:hover td {
+    background: rgba(255,255,255,0.12);
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.btn-secondary {
+    background: rgba(255,255,255,0.2);
+    border: none;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: rgba(255,255,255,0.35);
+}

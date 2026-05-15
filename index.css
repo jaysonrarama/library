@@ -1,0 +1,112 @@
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+
+    background-image: url("image/books.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* DARK OVERLAY */
+body::before{
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 0;
+}
+
+/* KEEP CONTENT ABOVE OVERLAY */
+body *{
+    position: relative;
+    z-index: 1;
+}
+
+/* NAVBAR */
+.navbar{
+    padding: 15px 0;
+}
+
+.navbar-brand{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+h1{
+    color: white;
+    font-size: 40px;
+}
+
+.subtitle{
+    color: #ffcc00;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+p{
+    color: #f1f1f1;
+}
+
+/* BUTTON */
+.btn-primary{
+    background: #3306c5;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover{
+    background: #ebdf03;
+    transform: scale(1.05);
+}
+
+
+.card{
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+    background: rgba(199, 215, 15, 0.9);
+    color: black;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+
+.featured-books .card{
+    width: 100%;
+    max-width: 380px;
+    margin: auto;
+}
+.featured-title{
+    background: linear-gradient(to right, #ff4d6d, #4dabf7);
+    -webkit-text-fill-color: transparent;
+
+    font-weight: bold;
+}
+
+
+.featured-books .card img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.container{
+    max-width: 1100px;
+}
+
+
+.mt-5{
+    margin-top: 60px !important;
+}
